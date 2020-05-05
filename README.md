@@ -95,12 +95,12 @@ python manage.py runserver 0.0.0.0:<port>
 
 ## Built With
 
-* [Django](https://www.djangoproject.com/) - TBD
-* [ImageAI](https://imageai.readthedocs.io/en/latest/index.html) - TBD
-* [Keras](https://keras.io/) -TBD 
-* [OpenCV](https://opencv.org/) - TBD
-* [Tensorflow](https://www.tensorflow.org/) - TBD
-* [Flutter](https://flutter.dev/) -TBD 
+* [Django](https://www.djangoproject.com/) 
+* [ImageAI](https://imageai.readthedocs.io/en/latest/index.html)
+* [Keras](https://keras.io/)
+* [OpenCV](https://opencv.org/) 
+* [Tensorflow](https://www.tensorflow.org/) 
+* [Flutter](https://flutter.dev/)
 
 ## Authors
 
