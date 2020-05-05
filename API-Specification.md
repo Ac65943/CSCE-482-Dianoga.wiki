@@ -1,6 +1,6 @@
 # API
 
-The api runs from a django web application at http://www.capstone.murtazahakimi.com
+The api runs from a django web application at capstone.murtazahakimi.com
 
 ## Usage
 
