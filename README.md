@@ -107,4 +107,4 @@ python manage.py runserver 0.0.0.0:<port>
 * **Murtaza Hakimi** - *Prediction API* - [MRTZA](https://github.com/MRTZA)
 * **Aisha Cabrera** - *Mobile App* - [Ac65943](https://github.com/Ac65943)
 * **Meryll Dewabrata** - *Machine Learning* - [m3rryll](https://github.com/m3rryll)
-* **Travis DeMoss** - *Testing* - [Unknown](https://github.com/)
+* **Travis DeMoss** - *Testing* - [tdemo06](https://github.com/tdemo06)
